@@ -155,6 +155,8 @@ Hermes can use these tools automatically when the `tubealfred_youtube` toolset i
 - Do not commit your key to a repository.
 - Rotate the key if you paste it into a shared chat, issue, or log.
 
+For credit monitoring outside Hermes, see the [REST billing summary](https://tubealfred.com/docs/guides/api-concepts#check-credit-balance-and-usage).
+
 ## Troubleshooting
 
 ### Hermes says no inference provider is configured
